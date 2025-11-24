@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prova de Estatística - 9º Ano</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        body {
+            width: 21cm;
+            margin: 0 auto;
+            padding: 15px;
+            background: white;
+            font-size: 13px;
+            line-height: 1.15;
+        }
+        
+        .page {
+            page-break-after: always;
+            margin-bottom: 20px;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 10px;
+            padding: 10px;
+            background: #2c5aa0;
+            color: white;
+            border-radius: 4px;
+        }
+        
+        .header h1 {
+            font-size: 18px;
+            margin-bottom: 3px;
+        }
+        
+        .header h2 {
+            font-size: 15px;
+            font-weight: normal;
+        }
+        
+        .student-info {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 12px;
+            padding: 8px;
+            background: #f0f0f0;
+            border-radius: 3px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+        
+        .instructions {
+            background: #e8f4fc;
+            padding: 8px;
+            border-radius: 3px;
+            margin-bottom: 10px;
+            border-left: 3px solid #2c5aa0;
+            font-size: 12px;
+        }
+        
+        .questions-container {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 12px;
+        }
+        
+        .question {
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 3px;
+            background: #fafafa;
+        }
+        
+        .question-number {
+            font-weight: bold;
+            color: #2c5aa0;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+        
+        .problem-text {
+            font-size: 12px;
+            color: #333;
+            margin-bottom: 8px;
+        }
+        
+        .data {
+            font-size: 11px;
+            color: #555;
+            background: #f0f0f0;
+            padding: 6px;
+            border-radius: 2px;
+            margin-bottom: 8px;
+            font-family: 'Courier New', monospace;
+            font-weight: bold;
+        }
+        
+        .answer-space {
+            min-height: 60px;
+            border: 1px dashed #999;
+            margin-top: 8px;
+            padding: 5px;
+            background: white;
+            font-size: 11px;
+        }
+        
+        .final-answers {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 5px;
+            margin-top: 5px;
+        }
+        
+        .final-answer {
+            text-align: center;
+            padding: 3px;
+            border-bottom: 1px solid #ccc;
+        }
+        
+        .answer-label {
+            color: #666;
+            font-style: italic;
+            font-size: 10px;
+        }
+        
+        .gabarito {
+            margin-top: 20px;
+            padding: 15px;
+            border: 2px solid #2c5aa0;
+            border-radius: 5px;
+            background: #f8f9fa;
+        }
+        
+        .gabarito h3 {
+            color: #2c5aa0;
+            text-align: center;
+            margin-bottom: 15px;
+            font-size: 16px;
+        }
+        
+        .gabarito-item {
+            margin-bottom: 10px;
+            padding: 8px;
+            background: white;
+            border-radius: 3px;
+            border-left: 3px solid #2c5aa0;
+        }
+        
+        .gabarito-number {
+            font-weight: bold;
+            color: #2c5aa0;
+        }
+        
+        .resposta {
+            font-weight: bold;
+            color: #d35400;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 15px;
+            padding: 10px;
+            font-size: 11px;
+            color: #666;
+            border-top: 1px solid #ddd;
+        }
+
+        @media print {
+            body {
+                padding: 10px;
+            }
+            
+            .page {
+                page-break-after: always;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Página 1 - Prova -->
+    <div class="page">
+        <div class="header">
+            <h1>Prova de Estatística - 9º Ano</h1>
+            <h2>Média, Mediana e Moda</h2>
+        </div>
+        
+        <div class="student-info">
+            <div><strong>Nome:</strong> _________________________</div>
+            <div><strong>Data:</strong> ___/___/_______</div>
+            <div><strong>Turma:</strong> _______</div>
+        </div>
+        
+        <div class="instructions">
+            <strong>Instruções:</strong> Resolva cada problema mostrando todos os cálculos passo a passo. 
+            Preencha as respostas finais no espaço indicado.
+        </div>
+        
+        <div class="questions-container">
+            <!-- Questão 1 -->
+            <div class="question">
+                <div class="question-number">1. Idades dos Alunos</div>
+                <div class="problem-text">Em uma pesquisa com 10 alunos, as idades coletadas foram:</div>
+                <div class="data">14, 15, 14, 16, 15, 14, 15, 16, 15, 14 anos</div>
+                <div class="answer-space">
+                    <strong>Passo a passo:</strong><br>
+                    ________________________________________________<br>
+                    ________________________________________________<br>
+                    ________________________________________________<br>
+                    <div class="final-answers">
+                        <div class="final-answer"><span class="answer-label">Média:</span> ______</div>
+                        <div class="final-answer"><span class="answer-label">Mediana:</span> ______</div>
+                        <div class="final-answer"><span class="answer-label">Moda:</span> ______</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Questão 2 -->
+            <div class="question">
+                <div class="question-number">2. Notas de Matemática</div>
+                <div class="problem-text">João obteve as seguintes notas durante o bimestre:</div>
+                <div class="data">7, 8, 6, 9, 5, 7, 8 pontos</div>
+                <div class="answer-space">
+                    <strong>Passo a passo:</strong><br>
+                    ________________________________________________<br>
+                    ________________________________________________<br>
+                    ________________________________________________<br>
+                    <div class="final-answers">
+                        <div class="final-answer"><span class="answer-label">Média:</span> ______</div>
+                        <div class="final-answer"><span class="answer-label">Mediana:</span> ______</div>
+                        <div class="final-answer"><span class="answer-label">Moda:</span> ______</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Questão 3 -->
+            <div class="question">
+                <div class="question-number">3. Número de Irmãos</div>
+                <div class="problem-text">Pesquisa sobre número de filhos por família:</div>
+                <div class="data">0, 1, 2, 1, 3, 1, 2, 1, 0, 4 filhos</div>
+                <div class="answer-space">
+                    <strong>Passo a passo:</strong><br>
+                    ________________________________________________<br>
+                    ________________________________________________<br>
+                    ________________________________________________<br>
+                    <div class="final-answers">
+                        <div class="final-answer"><span class="answer-label">Média:</span> ______</div>
+                        <div class="final-answer"><span class="answer-label">Mediana:</span> ______</div>
+                        <div class="final-answer"><span class="answer-label">Moda:</span> ______</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Questão 4 -->
+            <div class="question">
+                <div class="question-number">4. Salários Mensais</div>
+                <div class="problem-text">Salários dos funcionários de uma empresa:</div>
+                <div class="data">1200, 1500, 1300, 1200, 1800, 1200, 2000 reais</div>
+                <div class="answer-space">
+                    <strong>Passo a passo:</strong><br>
+                    ________________________________________________<br>
+                    ________________________________________________<br>
+                    ________________________________________________<br>
+                    <div class="final-answers">
+                        <div class="final-answer"><span class="answer-label">Média:</span> ______</div>
+                        <div class="final-answer"><span class="answer-label">Mediana:</span> ______</div>
+                        <div class="final-answer"><span class="answer-label">Moda:</span> ______</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Questão 5 -->
+            <div class="question">
+                <div class="question-number">5. Alturas do Grupo</div>
+                <div class="problem-text">Alturas medidas de um grupo de amigos:</div>
+                <div class="data">160, 165, 170, 155, 160, 175, 160, 165 cm</div>
+                <div class="answer-space">
+                    <strong>Passo a passo:</strong><br>
+                    ________________________________________________<br>
+                    ________________________________________________<br>
+                    ________________________________________________<br>
+                    <div class="final-answers">
+                        <div class="final-answer"><span class="answer-label">Média:</span> ______</div>
+                        <div class="final-answer"><span class="answer-label">Mediana:</span> ______</div>
+                        <div class="final-answer"><span class="answer-label">Moda:</span> ______</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Página 2 - Continuação da Prova -->
+    <div class="page">
+        <div class="header">
+            <h1>Prova de Estatística - 9º Ano</h1>
+            <h2>Média, Mediana e Moda (Continuação)</h2>
+        </div>
+        
+        <div class="questions-container">
+            <!-- Questão 6 -->
+            <div class="question">
+                <div class="question-number">6. Notas da Turma</div>
+                <div class="problem-text">Notas obtidas por 10 alunos em uma prova:</div>
+                <div class="data">6, 7, 8, 5, 9, 7, 6, 8, 7, 10 pontos</div>
+                <div class="answer-space">
+                    <strong>Passo a passo:</strong><br>
+                    ________________________________________________<br>
+                    ________________________________________________<br>
+                    ________________________________________________<br>
+                    <div class="final-answers">
+                        <div class="final-answer"><span class="answer-label">Média:</span> ______</div>
+                        <div class="final-answer"><span class="answer-label">Mediana:</span> ______</div>
+                        <div class="final-answer"><span class="answer-label">Moda:</span> ______</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Questão 7 -->
+            <div class="question">
+                <div class="question-number">7. Livros Lidos</div>
+                <div class="problem-text">Número de livros lidos por alunos no último mês:</div>
+                <div class="data">2, 3, 1, 4, 2, 5, 2, 3, 1, 2 livros</div>
+                <div class="answer-space">
+                    <strong>Passo a passo:</strong><br>
+                    ________________________________________________<br>
+                    ________________________________________________<br>
+                    ________________________________________________<br>
+                    <div class="final-answers">
+                        <div class="final-answer"><span class="answer-label">Média:</span> ______</div>
+                        <div class="final-answer"><span class="answer-label">Mediana:</span> ______</div>
+                        <div class="final-answer"><span class="answer-label">Moda:</span> ______</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Questão 8 -->
+            <div class="question">
+                <div class="question-number">8. Temperaturas Diárias</div>
+                <div class="problem-text">Temperaturas máximas registradas durante uma semana:</div>
+                <div class="data">28, 30, 32, 29, 31, 30, 33 °C</div>
+                <div class="answer-space">
+                    <strong>Passo a passo:</strong><br>
+                    ________________________________________________<br>
+                    ________________________________________________<br>
+                    ________________________________________________<br>
+                    <div class="final-answers">
+                        <div class="final-answer"><span class="answer-label">Média:</span> ______</div>
+                        <div class="final-answer"><span class="answer-label">Mediana:</span> ______</div>
+                        <div class="final-answer"><span class="answer-label">Moda:</span> ______</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Questão 9 -->
+            <div class="question">
+                <div class="question-number">9. Tempo de Deslocamento</div>
+                <div class="problem-text">Tempo gasto no caminho para a escola:</div>
+                <div class="data">15, 20, 25, 10, 30, 15, 20, 15, 25, 10 minutos</div>
+                <div class="answer-space">
+                    <strong>Passo a passo:</strong><br>
+                    ________________________________________________<br>
+                    ________________________________________________<br>
+                    ________________________________________________<br>
+                    <div class="final-answers">
+                        <div class="final-answer"><span class="answer-label">Média:</span> ______</div>
+                        <div class="final-answer"><span class="answer-label">Mediana:</span> ______</div>
+                        <div class="final-answer"><span class="answer-label">Moda:</span> ______</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Questão 10 -->
+            <div class="question">
+                <div class="question-number">10. Idades Familiares</div>
+                <div class="problem-text">Idades dos membros de uma família:</div>
+                <div class="data">8, 10, 12, 35, 38, 40, 42 anos</div>
+                <div class="answer-space">
+                    <strong>Passo a passo:</strong><br>
+                    ________________________________________________<br>
+                    ________________________________________________<br>
+                    ________________________________________________<br>
+                    <div class="final-answers">
+                        <div class="final-answer"><span class="answer-label">Média:</span> ______</div>
+                        <div class="final-answer"><span class="answer-label">Mediana:</span> ______</div>
+                        <div class="final-answer"><span class="answer-label">Moda:</span> ______</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>Verifique se respondeu todas as questões antes de entregar.</p>
+        </div>
+    </div>
+
+    <!-- Página 3 - Gabarito -->
+    <div class="page">
+        <div class="header">
+            <h1>Gabarito - Prova de Estatística</h1>
+            <h2>9º Ano - Média, Mediana e Moda</h2>
+        </div>
+        
+        <div class="gabarito">
+            <h3>RESPOSTAS E RESOLUÇÕES</h3>
+            
+            <div class="gabarito-item">
+                <div class="gabarito-number">1. Idades: 14,15,14,16,15,14,15,16,15,14</div>
+                <strong>Resolução:</strong> Soma = 148 | 10 elementos | Média = 148 ÷ 10 = 14,8<br>
+                Ordenado: 14,14,14,14,14,15,15,15,15,16 | Mediana = (14+15)÷2 = 14,5<br>
+                <span class="resposta">Média: 14,8 | Mediana: 14,5 | Moda: 14</span>
+            </div>
+            
+            <div class="gabarito-item">
+                <div class="gabarito-number">2. Notas: 7,8,6,9,5,7,8</div>
+                <strong>Resolução:</strong> Soma = 50 | 7 elementos | Média = 50 ÷ 7 ≈ 7,14<br>
+                Ordenado: 5,6,7,7,8,8,9 | Mediana = 7 (4º elemento)<br>
+                <span class="resposta">Média: 7,14 | Mediana: 7 | Moda: 7 e 8 (bimodal)</span>
+            </div>
+            
+            <div class="gabarito-item">
+                <div class="gabarito-number">3. Irmãos: 0,1,2,1,3,1,2,1,0,4</div>
+                <strong>Resolução:</strong> Soma = 15 | 10 elementos | Média = 15 ÷ 10 = 1,5<br>
+                Ordenado: 0,0,1,1,1,1,2,2,3,4 | Mediana = (1+1)÷2 = 1<br>
+                <span class="resposta">Média: 1,5 | Mediana: 1 | Moda: 1</span>
+            </div>
+            
+            <div class="gabarito-item">
+                <div class="gabarito-number">4. Salários: 1200,1500,1300,1200,1800,1200,2000</div>
+                <strong>Resolução:</strong> Soma = 10200 | 7 elementos | Média = 10200 ÷ 7 ≈ 1457,14<br>
+                Ordenado: 1200,1200,1200,1300,1500,1800,2000 | Mediana = 1300<br>
+                <span class="resposta">Média: 1457,14 | Mediana: 1300 | Moda: 1200</span>
+            </div>
+            
+            <div class="gabarito-item">
+                <div class="gabarito-number">5. Alturas: 160,165,170,155,160,175,160,165</div>
+                <strong>Resolução:</strong> Soma = 1310 | 8 elementos | Média = 1310 ÷ 8 = 163,75<br>
+                Ordenado: 155,160,160,160,165,165,170,175 | Mediana = (160+165)÷2 = 162,5<br>
+                <span class="resposta">Média: 163,75 | Mediana: 162,5 | Moda: 160</span>
+            </div>
+            
+            <div class="gabarito-item">
+                <div class="gabarito-number">6. Notas: 6,7,8,5,9,7,6,8,7,10</div>
+                <strong>Resolução:</strong> Soma = 73 | 10 elementos | Média = 73 ÷ 10 = 7,3<br>
+                Ordenado: 5,6,6,7,7,7,8,8,9,10 | Mediana = (7+7)÷2 = 7<br>
+                <span class="resposta">Média: 7,3 | Mediana: 7 | Moda: 7</span>
+            </div>
+            
+            <div class="gabarito-item">
+                <div class="gabarito-number">7. Livros: 2,3,1,4,2,5,2,3,1,2</div>
+                <strong>Resolução:</strong> Soma = 25 | 10 elementos | Média = 25 ÷ 10 = 2,5<br>
+                Ordenado: 1,1,2,2,2,2,3,3,4,5 | Mediana = (2+2)÷2 = 2<br>
+                <span class="resposta">Média: 2,5 | Mediana: 2 | Moda: 2</span>
+            </div>
+            
+            <div class="gabarito-item">
+                <div class="gabarito-number">8. Temperaturas: 28,30,32,29,31,30,33</div>
+                <strong>Resolução:</strong> Soma = 213 | 7 elementos | Média = 213 ÷ 7 ≈ 30,43<br>
+                Ordenado: 28,29,30,30,31,32,33 | Mediana = 30<br>
+                <span class="resposta">Média: 30,43 | Mediana: 30 | Moda: 30</span>
+            </div>
+            
+            <div class="gabarito-item">
+                <div class="gabarito-number">9. Tempo: 15,20,25,10,30,15,20,15,25,10</div>
+                <strong>Resolução:</strong> Soma = 185 | 10 elementos | Média = 185 ÷ 10 = 18,5<br>
+                Ordenado: 10,10,15,15,15,20,20,25,25,30 | Mediana = (15+20)÷2 = 17,5<br>
+                <span class="resposta">Média: 18,5 | Mediana: 17,5 | Moda: 15</span>
+            </div>
+            
+            <div class="gabarito-item">
+                <div class="gabarito-number">10. Idades: 8,10,12,35,38,40,42</div>
+                <strong>Resolução:</strong> Soma = 185 | 7 elementos | Média = 185 ÷ 7 ≈ 26,43<br>
+                Ordenado: 8,10,12,35,38,40,42 | Mediana = 35<br>
+                <span class="resposta">Média: 26,43 | Mediana: 35 | Moda: Não tem (amodal)</span>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>Gabarito para uso do professor</p>
+        </div>
+    </div>
+</body>
+</html>
